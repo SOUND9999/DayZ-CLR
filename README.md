@@ -1,3 +1,6 @@
+<img width="1195" height="549" alt="screenshot1" src="https://github.com/user-attachments/assets/07a5a9f5-dd58-4416-98fe-5b0d2511f377" />
+<img width="1359" height="751" alt="screenshot2" src="https://github.com/user-attachments/assets/89b35639-b49b-4d91-8039-3ec60311a30d" />
+
 # DayZ CLR – Combination Lock Robot
 
 **DayZ CLR** is a Java-based automation tool for brute‑forcing 3‑dial and 4‑dial combination locks in the game *DayZ*.  
